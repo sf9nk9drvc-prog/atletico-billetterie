@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 128" fill="none" role="img" aria-label="Logo Atlético Pass">
+  <defs>
+    <clipPath id="shieldClip">
+      <path d="M12 14 C12 10 15 8 19 8 L101 8 C105 8 108 10 108 14 L108 62 C108 92 84 111 60 120 C36 111 12 92 12 62 Z"/>
+    </clipPath>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#162447"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D93826"/>
+      <stop offset="100%" stop-color="#B72516"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Dark Navy Shield Frame -->
+  <path d="M6 12 C6 5.5 11 2 18 2 L102 2 C109 2 114 5.5 114 12 L114 63 C114 96.5 87.5 117 60 126.5 C32.5 117 6 96.5 6 63 Z"
+        fill="url(#navyGrad)" stroke="#F5B700" stroke-width="2.5"/>
+
+  <!-- Inner White Border -->
+  <path d="M12 14 C12 10 15 8 19 8 L101 8 C105 8 108 10 108 14 L108 62 C108 92 84 111 60 120 C36 111 12 92 12 62 Z"
+        fill="#FFFFFF"/>
+
+  <!-- Striped Lower Shield Body -->
+  <g clip-path="url(#shieldClip)">
+    <rect x="12" y="8" width="96" height="114" fill="#FFFFFF"/>
+    <rect x="16" y="8" width="13" height="114" fill="url(#redGrad)"/>
+    <rect x="40" y="8" width="13" height="114" fill="url(#redGrad)"/>
+    <rect x="67" y="8" width="13" height="114" fill="url(#redGrad)"/>
+    <rect x="91" y="8" width="13" height="114" fill="url(#redGrad)"/>
+
+    <!-- Upper-Left Navy Canton -->
+    <path d="M10 6 L84 6 L10 74 Z" fill="url(#navyGrad)"/>
+    <!-- Crisp White Diagonal Separator -->
+    <path d="M10 74 L84 6" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Minimalist Gold Stadium / Ticket Arch Emblem inside Canton -->
+    <path d="M27 33 C27 25 34 20 42 20 C50 20 57 25 57 33" stroke="#F5B700" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <circle cx="42" cy="36" r="5.5" fill="#F5B700"/>
+    <path d="M35 45 L49 45" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- 7 Crisp White Stars along the Canton -->
+    <g fill="#FFFFFF">
+      <polygon points="22,15 23.1,17.8 26,18 23.8,19.8 24.5,22.6 22,21 19.5,22.6 20.2,19.8 18,18 20.9,17.8"/>
+      <polygon points="33,13 34,15.5 36.6,15.7 34.6,17.3 35.2,19.9 33,18.4 30.8,19.9 31.4,17.3 29.4,15.7 32,15.5"/>
+      <polygon points="45,12 46,14.5 48.6,14.7 46.6,16.3 47.2,18.9 45,17.4 42.8,18.9 43.4,16.3 41.4,14.7 44,14.5"/>
+      <polygon points="57,13 58,15.5 60.6,15.7 58.6,17.3 59.2,19.9 57,18.4 54.8,19.9 55.4,17.3 53.4,15.7 56,15.5"/>
+      <polygon points="68,14 68.9,16.2 71.2,16.4 69.4,17.8 70,20 68,18.7 66,20 66.6,17.8 64.8,16.4 67.1,16.2"/>
+      <polygon points="20,28 21,30.5 23.6,30.7 21.6,32.3 22.2,34.9 20,33.4 17.8,34.9 18.4,32.3 16.4,30.7 19,30.5"/>
+      <polygon points="20,42 21,44.5 23.6,44.7 21.6,46.3 22.2,48.9 20,47.4 17.8,48.9 18.4,46.3 16.4,44.7 19,44.5"/>
+    </g>
+  </g>
+
+  <!-- Crisp Inner Shield Outline -->
+  <path d="M12 14 C12 10 15 8 19 8 L101 8 C105 8 108 10 108 14 L108 62 C108 92 84 111 60 120 C36 111 12 92 12 62 Z"
+        stroke="#0B132B" stroke-width="2" fill="none"/>
+</svg>

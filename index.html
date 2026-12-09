@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlético Pass — Billetterie Officielle, Fidélité &amp; Impact Solidaire</title>
+  <meta name="description" content="Atlético Pass : l'application officielle de billetterie du club Atlético. Billets QR sans frais cachés, concours mensuels, giveaways signés et tombola solidaire pour La Table Atlético.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Atlético Pass — Billetterie Officielle &amp; Fidélité Solidaire">
+  <meta property="og:description" content="Achetez vos billets en direct du club, gagnez des maillots signés et des places offertes chaque mois, et soutenez la réinsertion par la cuisine à La Table Atlético.">
+  <meta property="og:image" content="assets/img/pub-atletico.png">
+  <meta name="theme-color" content="#0B132B">
+
+  <!-- HD SVG Favicon -->
+  <link rel="icon" href="assets/img/logo-atletico.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/logo-atletico.svg">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ====================================================================== -->
+  <!-- NAVBAR STICKY (Logo HD compact 36x36 en haut à gauche)                  -->
+  <!-- ====================================================================== -->
+  <header class="navbar" id="mainNavbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="Accueil Atlético Pass">
+        <img src="assets/img/logo-atletico.svg"
+             alt="Écusson officiel Atlético"
+             width="36"
+             height="36"
+             class="brand-logo">
+        <span class="brand-wordmark">
+          Atlético <span class="accent">Pass</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <a href="#prix-process" class="btn btn-sm btn-primary nav-cta-desktop">
+          Simuler mes points <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navDropdown">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu déroulant discret (desktop & mobile) -->
+    <nav class="nav-dropdown" id="navDropdown" aria-label="Menu de navigation" aria-hidden="true">
+      <a href="#entreprise" class="nav-dropdown-link"><i class="fa-solid fa-shield-halved"></i> Notre histoire</a>
+      <a href="#produit" class="nav-dropdown-link"><i class="fa-solid fa-mobile-screen-button"></i> L'App mobile</a>
+      <a href="#place" class="nav-dropdown-link"><i class="fa-solid fa-ticket"></i> Billetterie officielle</a>
+      <a href="#prix-process" class="nav-dropdown-link"><i class="fa-solid fa-sliders"></i> Billets &amp; Fidélité</a>
+      <a href="#promotion" class="nav-dropdown-link"><i class="fa-solid fa-trophy"></i> Concours &amp; La Table</a>
+      <a href="#publicite" class="nav-dropdown-link"><i class="fa-solid fa-image"></i> Saison 2026</a>
+      <a href="#faq" class="nav-dropdown-link"><i class="fa-regular fa-circle-question"></i> Aide &amp; FAQ</a>
+      <div class="nav-dropdown-footer">
+        <a href="#prix-process" class="btn btn-sm btn-primary nav-cta-mobile" style="width: 100%;">
+          Simuler mes points <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ==================================================================== -->
+    <!-- SECTION 1 : HERO STADE & APPLICATION MOBILE INTERACTIVE              -->
+    <!-- ==================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">
+            <span class="hero-pill-badge">APP OFFICIELLE 2026</span>
+            <span>0 € frais cachés · Concours &amp; Giveaways chaque mois</span>
+          </div>
+
+          <h1 class="hero-title">
+            Chaque match vous rapproche des joueurs <span class="hero-title-accent">et change une vie.</span>
+          </h1>
+
+          <p class="hero-lead">
+            <strong>Atlético Pass</strong> est l'application officielle de billetterie du club Atlético. Réservez vos places directement auprès du club, débloquez des maillots signés et des places offertes chaque mois, et soutenez la réinsertion en restauration au restaurant du club.
+          </p>
+
+          <div class="hero-pillars">
+            <div class="hero-pillar">
+              <span class="hero-pillar-icon"><i class="fa-solid fa-qrcode"></i></span>
+              <span>Billet QR anti-fraude</span>
+            </div>
+            <div class="hero-pillar">
+              <span class="hero-pillar-icon"><i class="fa-solid fa-trophy"></i></span>
+              <span>Places offertes aux fidèles</span>
+            </div>
+            <div class="hero-pillar">
+              <span class="hero-pillar-icon"><i class="fa-solid fa-shirt"></i></span>
+              <span>Giveaways signés / mois</span>
+            </div>
+            <div class="hero-pillar">
+              <span class="hero-pillar-icon"><i class="fa-solid fa-utensils"></i></span>
+              <span>Tombola réinsertion SDF</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#produit" class="btn btn-primary">
+              Découvrir Atlético Pass <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#publicite" class="btn btn-ghost-light">
+              <i class="fa-solid fa-heart"></i> L'esprit Atlético
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <span class="hero-trust-item"><i class="fa-solid fa-circle-check"></i> Billets officiels en direct du club</span>
+            <span class="hero-trust-item"><i class="fa-solid fa-circle-check"></i> Dès 19 € sans frais cachés</span>
+            <span class="hero-trust-item"><i class="fa-solid fa-circle-check"></i> Engagement solidaire à La Table Atlético</span>
+          </div>
+        </div>
+
+        <!-- Mockup Smartphone Interactif (3 onglets) -->
+        <div class="hero-visual" data-reveal>
+          <div class="phone-shell">
+            <div class="phone-notch">
+              <span>20:45 · Jour de match</span>
+              <span><i class="fa-solid fa-signal"></i> 5G <i class="fa-solid fa-battery-full ms-1"></i></span>
+            </div>
+
+            <div class="phone-app-header">
+              <div class="phone-app-title">
+                <img src="assets/img/logo-atletico.svg" alt="Logo Atlético miniature" width="24" height="24">
+                <span>Atlético Pass</span>
+              </div>
+              <span class="phone-rank-badge"><i class="fa-solid fa-crown"></i> Fan Or · 1 450 pts</span>
+            </div>
+
+            <div class="phone-tabs" role="tablist" aria-label="Aperçu de l'application mobile">
+              <button type="button" class="phone-tab is-active" data-phone-tab="ticket" role="tab" aria-selected="true">Mon Billet</button>
+              <button type="button" class="phone-tab" data-phone-tab="loyalty" role="tab" aria-selected="false">Fidélité</button>
+              <button type="button" class="phone-tab" data-phone-tab="giveaway" role="tab" aria-selected="false">Giveaway</button>
+            </div>
+
+            <!-- Écran 1 : Billet QR -->
+            <div class="phone-screen is-active" data-phone-screen="ticket">
+              <div class="ticket-card">
+                <div class="ticket-top">
+                  <div class="ticket-comp">Championnat · Journée 24</div>
+                  <div class="ticket-match">Atlético vs Sporting Club</div>
+                  <div class="ticket-date"><i class="fa-regular fa-calendar"></i> Samedi · 21h00 · Stade Atlético</div>
+                </div>
+                <div class="ticket-body">
+                  <div class="ticket-meta-grid">
+                    <div>
+                      <div class="ticket-meta-label">Porte</div>
+                      <div class="ticket-meta-val">Nord 14</div>
+                    </div>
+                    <div>
+                      <div class="ticket-meta-label">Rang</div>
+                      <div class="ticket-meta-val">08</div>
+                    </div>
+                    <div>
+                      <div class="ticket-meta-label">Place</div>
+                      <div class="ticket-meta-val">22</div>
+                    </div>
+                  </div>
+                  <div class="ticket-qr-row">
+                    <div class="ticket-qr-box" aria-hidden="true">
+                      <!-- Crisp SVG QR code -->
+                      <svg viewBox="0 0 36 36" width="100%" height="100%" shape-rendering="crispEdges">
+                        <rect width="36" height="36" fill="#ffffff"/>
+                        <path fill="#0b132b" d="M2 2h10v10H2zm2 2v6h6V4zm2 2h2v2H6zM24 2h10v10H24zm2 2v6h6V4zm2 2h2v2h-2zM2 24h10v10H2zm2 2v6h6v-6zm2 2h2v2H6zM14 2h2v2h-2zm4 0h2v4h-2zm-2 4h2v2h-2zm-2 4h4v2h-4zm4 4h2v4h-2zm-4 2h2v4h-2zm8-6h2v4h-2zm4 2h2v2h-2zm4-2h2v6h-2zm-10 6h4v2h-4zm6 0h4v4h-4zm-8 4h6v2h-6zm8 2h2v4h-2zm4-2h4v2h-4zm0 4h2v4h-2zm4 2h2v4h-2zm-12 2h4v2h-4zm6 2h4v2h-4zm-12 0h4v4h-4z"/>
+                      </svg>
+                    </div>
+                    <div>
+                      <span class="ticket-verified"><i class="fa-solid fa-shield-halved"></i> Billet certifié</span>
+                      <div class="ticket-note">
+                        +150 pts fidélité crédités · 1 ticket <strong>Tombola Solidaire</strong> inclus pour La Table Atlético.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Écran 2 : Fidélité -->
+            <div class="phone-screen" data-phone-screen="loyalty">
+              <div class="phone-panel-card">
+                <div style="font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; color: #cbd5e1;">Votre cagnotte supporter</div>
+                <div class="loyalty-points-big">1 450 pts</div>
+                <div style="font-size: 0.8rem; color: #e2e8f0;">Plus que <strong>150 pts</strong> avant votre place offerte en Tribune Sud !</div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 88%;"></div>
+                </div>
+                <div class="phone-activity-list">
+                  <div class="phone-activity-item">
+                    <span><i class="fa-solid fa-ticket text-warning me-1"></i> Achat billet J24 (App)</span>
+                    <strong style="color: var(--gold);">+150 pts</strong>
+                  </div>
+                  <div class="phone-activity-item">
+                    <span><i class="fa-solid fa-utensils text-warning me-1"></i> Bonus Tombola Solidaire</span>
+                    <strong style="color: var(--gold);">+50 pts</strong>
+                  </div>
+                  <div class="phone-activity-item">
+                    <span><i class="fa-solid fa-fire text-warning me-1"></i> Série 3 matchs consécutifs</span>
+                    <strong style="color: var(--gold);">+250 pts</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Écran 3 : Giveaway -->
+            <div class="phone-screen" data-phone-screen="giveaway">
+              <div class="phone-panel-card">
+                <div class="giveaway-lot-box">
+                  <div style="font-size: 0.7rem; text-transform: uppercase; font-weight: 800; color: var(--gold); letter-spacing: 0.06em;">Tirage mensuel · Dans 4 jours</div>
+                  <div style="font-weight: 800; font-size: 1rem; margin: 0.25rem 0;">Maillot #7 Dédicacé + 2 Places VIP</div>
+                  <div style="font-size: 0.76rem; color: #e2e8f0;">Réservé aux acheteurs actifs de l'application mobile ce mois-ci.</div>
+                </div>
+                <div class="phone-activity-list">
+                  <div class="phone-activity-item">
+                    <span>Vos chances ce mois-ci</span>
+                    <strong style="color: var(--gold);">12 entrées</strong>
+                  </div>
+                  <div class="phone-activity-item">
+                    <span>Tombola La Table Atlético</span>
+                    <strong style="color: #6ee7b7;">Actif (+2 repas financés)</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="phone-floating-pill">
+              <span class="phone-floating-icon"><i class="fa-solid fa-heart"></i></span>
+              <div>
+                <div style="font-weight: 800; color: var(--navy); line-height: 1.2;">12 400 repas formateurs</div>
+                <div style="font-size: 0.72rem; color: var(--muted);">financés dans notre restaurant</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- SECTION 2 : PRÉSENTATION DE L'ENTREPRISE & VALEURS                   -->
+    <!-- ==================================================================== -->
+    <section id="entreprise" class="section section-white">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Notre histoire</span>
+          <h2 class="section-title">Plus qu'un club de football : une maison populaire, fidèle et solidaire</h2>
+          <p class="section-subtitle">
+            Le club Atlético réunit des dizaines de milliers de supporters chaque semaine. Nous avons créé notre propre billetterie pour récompenser ceux qui font vibrer le stade et tendre la main à ceux qui veulent reconstruire leur avenir.
+          </p>
+        </div>
+
+        <div class="heritage-story" data-reveal>
+          <div class="heritage-meta">
+            <i class="fa-solid fa-landmark"></i> Fondé en 1903 · Madrid · Les Colchoneros
+          </div>
+          <p class="heritage-text">
+            Fondé le <strong>26 avril 1903</strong> par trois étudiants basques installés à Madrid, l'<strong>Atlético de Madrid</strong> s'est forgé en plus d'un siècle une identité unique dans le football espagnol et européen. Surnommés les <em>Colchoneros</em> pour leurs célèbres rayures rouge et blanc adoptées en 1911, les Madrilènes ont bâti un palmarès majeur — 11 titres de champion d'Espagne, 10 Coupes du Roi et 3 Ligues Europa — porté par une devise qui ne change jamais : <em>coraje y corazón</em> (courage et cœur). Du mythique Vicente-Calderón au Metropolitano, le club reste avant tout celui d'un public populaire, exigeant et profondément fidèle.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <article class="card" data-reveal>
+            <div class="icon-tile icon-tile-red"><i class="fa-solid fa-fire"></i></div>
+            <h3>Passion populaire</h3>
+            <p class="text-muted">
+              Rendre l'accès au stade juste et transparent pour les familles et les jeunes, sans commission abusive ni spéculation.
+            </p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="icon-tile icon-tile-gold"><i class="fa-solid fa-award"></i></div>
+            <h3>Fidélité récompensée</h3>
+            <p class="text-muted">
+              Venir soutenir l'équipe tout au long de la saison mérite d'être célébré : nos supporters les plus assidus sont récompensés chaque mois.
+            </p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="icon-tile"><i class="fa-solid fa-hands-holding-heart"></i></div>
+            <h3>Solidarité concrète</h3>
+            <p class="text-muted">
+              Au sein même du stade, notre restaurant officiel <strong>La Table Atlético</strong> forme et réinsère des personnes sans-abri aux métiers de la restauration.
+            </p>
+          </article>
+        </div>
+
+        <div class="company-banner" data-reveal>
+          <div style="position: relative; z-index: 1;">
+            <span class="eyebrow eyebrow-dark"><span class="eyebrow-dot"></span> Notre engagement</span>
+            <h3 style="font-size: clamp(1.35rem, 2.5vw, 1.85rem); margin-bottom: 0.7rem;">
+              Un club ancré dans sa ville, une billetterie au service du collectif
+            </h3>
+            <p style="color: rgba(226, 232, 240, 0.86); margin-bottom: 0;">
+              Avec son application <strong>Atlético Pass</strong>, le club maîtrise toute l'expérience supporter — de l'achat du billet à la vie des tribunes, jusqu'à la formation de personnes sans-abri au sein de sa brigade de cuisine solidaire.
+            </p>
+          </div>
+          <div class="company-kpis">
+            <div class="company-kpi-box">
+              <div class="company-kpi-val">100 %</div>
+              <div class="company-kpi-label">Billetterie gérée par le club</div>
+            </div>
+            <div class="company-kpi-box">
+              <div class="company-kpi-val">12 / an</div>
+              <div class="company-kpi-label">Grands concours mensuels</div>
+            </div>
+            <div class="company-kpi-box">
+              <div class="company-kpi-val">42</div>
+              <div class="company-kpi-label">Apprentis SDF formés / an</div>
+            </div>
+            <div class="company-kpi-box">
+              <div class="company-kpi-val">0 €</div>
+              <div class="company-kpi-label">Frais de dossier cachés</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- SECTION 3 : LE PRODUIT (L'APPLICATION ATLÉTICO PASS)                 -->
+    <!-- ==================================================================== -->
+    <section id="produit" class="section section-surface">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> L'App mobile</span>
+          <h2 class="section-title">Atlético Pass : bien plus qu'un simple billet d'entrée</h2>
+          <p class="section-subtitle">
+            Conçue comme un compagnon de match complet sur iOS, Android et web, l'application réunit billetterie sécurisée, fidélité, concours et tombola solidaire.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="card bento-featured bento-span-3" data-reveal>
+            <div class="icon-tile icon-tile-red"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3>Billet QR intelligent &amp; Wallet instantané</h3>
+            <p class="text-muted">
+              Achat en moins de 30 secondes, billet disponible hors connexion dans le téléphone, QR code sécurisé anti-contrefaçon et transfert simple à un proche en un clic.
+            </p>
+            <div class="feature-tag-row">
+              <span class="feature-tag">QR code sécurisé</span>
+              <span class="feature-tag">Mode hors ligne</span>
+              <span class="feature-tag">Apple &amp; Google Wallet</span>
+            </div>
+          </article>
+
+          <article class="card bento-span-3" data-reveal>
+            <div class="icon-tile icon-tile-gold"><i class="fa-solid fa-star"></i></div>
+            <h3>Programme de Fidélité intégré</h3>
+            <p class="text-muted">
+              Chaque billet acheté sur l'application mobile crédite automatiquement des points Atlético. Cumulez-les pour débloquer des places offertes, des réductions en boutique et des accès avant-match.
+            </p>
+            <div class="feature-tag-row">
+              <span class="feature-tag">+150 pts par match</span>
+              <span class="feature-tag">Bonus séries</span>
+              <span class="feature-tag">Places offertes</span>
+            </div>
+          </article>
+
+          <article class="card bento-span-2" data-reveal>
+            <div class="icon-tile icon-tile-red"><i class="fa-solid fa-gift"></i></div>
+            <h3>Concours mensuels fidélité</h3>
+            <p class="text-muted">
+              Chaque fin de mois, les acheteurs réguliers de l'app participent automatiquement à un tirage pour remporter des places VIP et des billets offerts pour le prochain derby.
+            </p>
+          </article>
+
+          <article class="card bento-span-2" data-reveal>
+            <div class="icon-tile icon-tile-gold"><i class="fa-solid fa-shirt"></i></div>
+            <h3>Giveaways de pièces signées</h3>
+            <p class="text-muted">
+              Maillots officiels dédicacés, ballons de match et pièces collector signées par les joueurs sont mis en jeu exclusivement pour la communauté Atlético Pass.
+            </p>
+          </article>
+
+          <article class="card bento-span-2" data-reveal>
+            <div class="icon-tile"><i class="fa-solid fa-hand-holding-heart"></i></div>
+            <h3>Tombola Solidaire en 1 clic</h3>
+            <p class="text-muted">
+              Lors de chaque commande, ajoutez un ticket de tombola solidaire : 100 % des fonds forment des personnes SDF à la cuisine et au service dans le restaurant officiel du club.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- SECTION 4 : LA PLACE (DISTRIBUTION DIRECTE ULTRA-COURTE)             -->
+    <!-- ==================================================================== -->
+    <section id="place" class="section section-white">
+      <div class="container">
+        <div class="place-grid">
+          <div data-reveal>
+            <span class="eyebrow"><span class="eyebrow-dot"></span> Billetterie officielle</span>
+            <h2 class="section-title">Achetez directement auprès d'Atlético, sans intermédiaire</h2>
+            <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+              Vos places sont disponibles uniquement sur nos canaux officiels : l'application mobile <em>Atlético Pass</em> (iOS &amp; Android) et le site officiel du club, sans aucun revendeur externe.
+            </p>
+
+            <div class="place-benefits">
+              <div class="place-benefit-item">
+                <div class="icon-tile icon-tile-red" style="margin-bottom: 0; width: 42px; height: 42px; min-width: 42px;">
+                  <i class="fa-solid fa-tags"></i>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;">Prix juste garanti</h4>
+                  <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0;">Zéro commission de plateforme tierce : vous payez le tarif officiel fixé par le club.</p>
+                </div>
+              </div>
+
+              <div class="place-benefit-item">
+                <div class="icon-tile icon-tile-gold" style="margin-bottom: 0; width: 42px; height: 42px; min-width: 42px;">
+                  <i class="fa-solid fa-users-viewfinder"></i>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;">Une relation directe avec vos avantages</h4>
+                  <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0;">Chaque billet acheté sur l'app suit votre fidélité pour vous ouvrir l'accès aux concours mensuels et aux places offertes.</p>
+                </div>
+              </div>
+
+              <div class="place-benefit-item">
+                <div class="icon-tile" style="margin-bottom: 0; width: 42px; height: 42px; min-width: 42px;">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;">Fin du marché noir &amp; bourse officielle</h4>
+                  <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0;">La revente entre supporters se fait uniquement dans l'app au tarif d'achat, protégeant le public contre les faux billets.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Schéma comparatif Billetterie directe vs Revendeurs -->
+          <div class="circuit-card" data-reveal>
+            <h3 style="font-size: 1.15rem; margin-bottom: 1rem;">Pourquoi réserver sur Atlético Pass ?</h3>
+
+            <div class="circuit-box circuit-box-direct">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <strong style="color: var(--red);"><i class="fa-solid fa-circle-check me-1"></i> Directement avec Atlético</strong>
+                <span class="feature-tag" style="background: var(--red-soft); color: var(--red);">0 frais cachés</span>
+              </div>
+              <div class="circuit-flow">
+                <div class="circuit-node highlight">Club Atlético<br><small>Billetterie</small></div>
+                <i class="fa-solid fa-arrow-right circuit-arrow"></i>
+                <div class="circuit-node">App Atlético Pass<br><small>&amp; Site officiel</small></div>
+                <i class="fa-solid fa-arrow-right circuit-arrow"></i>
+                <div class="circuit-node highlight">Supporter<br><small>Place garantie</small></div>
+              </div>
+            </div>
+
+            <div class="circuit-box" style="opacity: 0.72;">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <strong style="color: var(--muted);"><i class="fa-solid fa-ban me-1"></i> Sites de revente externes</strong>
+                <span class="feature-tag">+15 à +40 % frais</span>
+              </div>
+              <div class="circuit-flow">
+                <div class="circuit-node">Club</div>
+                <i class="fa-solid fa-arrow-right circuit-arrow"></i>
+                <div class="circuit-node">Plateforme</div>
+                <i class="fa-solid fa-arrow-right circuit-arrow"></i>
+                <div class="circuit-node">Revendeur</div>
+                <i class="fa-solid fa-arrow-right circuit-arrow"></i>
+                <div class="circuit-node">Billet surtaxé</div>
+              </div>
+            </div>
+
+            <div style="font-size: 0.84rem; color: var(--muted); margin-top: 0.5rem;">
+              <i class="fa-solid fa-store me-1" style="color: var(--navy);"></i>
+              <strong>Complément physique au stade :</strong> guichet d'accueil &amp; comptoir <em>La Table Atlético</em> les jours de match pour accompagner les supporters moins connectés.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- SECTION 5 : LE PROCESS (3 ÉTAPES) & LES PRIX + SIMULATEUR            -->
+    <!-- ==================================================================== -->
+    <section id="prix-process" class="section section-surface">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Vos billets en 3 clics</span>
+          <h2 class="section-title">Un achat en 30 secondes et des places accessibles à tous</h2>
+          <p class="section-subtitle">
+            Réservez votre place en trois étapes simples à un tarif juste, et profitez de votre fidélité tout au long de la saison.
+          </p>
+        </div>
+
+        <!-- Parcours en 3 étapes -->
+        <div class="steps-grid">
+          <article class="card" data-reveal>
+            <div class="step-header">
+              <div class="icon-tile" style="margin-bottom: 0;"><i class="fa-solid fa-calendar-check"></i></div>
+              <span class="step-badge">Étape 01</span>
+            </div>
+            <h3>Choisis ton match &amp; ta tribune</h3>
+            <p class="text-muted" style="margin-bottom: 0;">
+              Plan du stade en temps réel, vue depuis le siège et prix net affiché dès le premier écran.
+            </p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="step-header">
+              <div class="icon-tile icon-tile-red" style="margin-bottom: 0;"><i class="fa-solid fa-ticket"></i></div>
+              <span class="step-badge">Étape 02</span>
+            </div>
+            <h3>Cumule tes points &amp; participe</h3>
+            <p class="text-muted" style="margin-bottom: 0;">
+              Paiement en 1 geste. Tu reçois tes points fidélité, ton ticket concours mensuel et peux ajouter la Tombola Solidaire.
+            </p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="step-header">
+              <div class="icon-tile icon-tile-gold" style="margin-bottom: 0;"><i class="fa-solid fa-qrcode"></i></div>
+              <span class="step-badge">Étape 03</span>
+            </div>
+            <h3>Scanne ton QR au stade</h3>
+            <p class="text-muted" style="margin-bottom: 0;">
+              Billet prêt hors réseau. Après le match, reçois ton bonus présence et suis les tirages giveaways dans l'app.
+            </p>
+          </article>
+        </div>
+
+        <!-- Tarifs + Simulateur interactif -->
+        <div class="pricing-sim-grid">
+          <div class="pricing-card" data-reveal>
+            <div>
+              <span class="eyebrow" style="margin-bottom: 0.75rem;"><span class="eyebrow-dot"></span> Des places accessibles à tous</span>
+              <h3>Tarifs clairs, zéro commission</h3>
+              <p class="text-muted" style="font-size: 0.94rem;">
+                Des prix populaires et transparents pour vibrer ensemble au stade, avec des tarifs réduits pour les jeunes et des formules VIP.
+              </p>
+
+              <div class="price-hero-row">
+                <span style="font-size: 0.95rem; font-weight: 700; color: var(--muted);">À partir de</span>
+                <span class="price-big">19 €</span>
+                <span style="font-size: 0.9rem; font-weight: 600; color: var(--muted);">/ match · TTC</span>
+              </div>
+              <div style="font-size: 0.84rem; color: var(--red); font-weight: 700;">
+                Pass Fidélité &amp; Concours Mensuels : 0 € (inclus dans l'application)
+              </div>
+
+              <ul class="check-list">
+                <li><i class="fa-solid fa-check"></i><span><strong>0 € de frais de dossier</strong> sur l'app et le web officiel</span></li>
+                <li><i class="fa-solid fa-check"></i><span><strong>Tarif Jeune &amp; Étudiant (-30 %)</strong> en Tribune Populaire</span></li>
+                <li><i class="fa-solid fa-check"></i><span><strong>Option Tombola Solidaire (2 € ou 5 €)</strong> 100 % dédiée à La Table Atlético</span></li>
+                <li><i class="fa-solid fa-check"></i><span><strong>Revente officielle encadrée</strong> sans majoration spéculative</span></li>
+              </ul>
+            </div>
+
+            <a href="#promotion" class="btn btn-primary" style="width: 100%;">
+              Voir les lots &amp; concours du mois <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Simulateur Interactif -->
+          <div class="sim-card" data-reveal>
+            <div>
+              <span class="eyebrow eyebrow-dark" style="margin-bottom: 0.85rem;"><span class="eyebrow-dot"></span> Simulateur interactif · Fidélité &amp; Impact</span>
+              <h3 style="margin-bottom: 0.4rem;">Calculez vos récompenses sur la saison</h3>
+              <p style="font-size: 0.88rem; color: rgba(226, 232, 240, 0.82); margin-bottom: 1.25rem;">
+                Déplacez le curseur selon votre nombre de matchs pour voir votre statut, vos chances de giveaway et votre impact social.
+              </p>
+
+              <div class="sim-slider-wrap">
+                <div class="sim-slider-top">
+                  <label for="simMatches">Billets achetés sur l'app :</label>
+                  <span class="sim-match-count" id="simMatchLabel">8 matchs / saison</span>
+                </div>
+                <input type="range" min="1" max="19" value="8" class="sim-range" id="simMatches">
+
+                <div class="sim-toggle-row">
+                  <label for="simRaffleToggle" style="cursor: pointer;">
+                    <i class="fa-solid fa-utensils me-1" style="color: var(--gold);"></i>
+                    Ajouter 1 ticket Tombola Solidaire (+2 € / match)
+                  </label>
+                  <input type="checkbox" id="simRaffleToggle" checked style="width: 18px; height: 18px; accent-color: var(--gold); cursor: pointer;">
+                </div>
+              </div>
+            </div>
+
+            <div class="sim-results-grid">
+              <div class="sim-result-box">
+                <div class="sim-result-val" id="simPoints">1 600 pts</div>
+                <div class="sim-result-label">Points Atlético cumulés</div>
+              </div>
+              <div class="sim-result-box">
+                <div class="sim-result-val" id="simTier">Fidèle Or</div>
+                <div class="sim-result-label">Statut Supporter débloqué</div>
+              </div>
+              <div class="sim-result-box">
+                <div class="sim-result-val" id="simChances">32 chances</div>
+                <div class="sim-result-label">Entrées aux giveaways &amp; places offertes</div>
+              </div>
+              <div class="sim-result-box">
+                <div class="sim-result-val" id="simMeals">16 repas</div>
+                <div class="sim-result-label">Repas formateurs à La Table Atlético</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- SECTION 6 : PROMOTION, GIVEAWAYS & PREUVES (LA TABLE ATLÉTICO)       -->
+    <!-- ==================================================================== -->
+    <section id="promotion" class="section section-navy">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow eyebrow-dark"><span class="eyebrow-dot"></span> Concours &amp; La Table Atlético</span>
+          <h2 class="section-title" style="color: var(--white);">Concours mensuels, pièces signées &amp; réinsertion par la cuisine</h2>
+          <p class="section-subtitle" style="color: rgba(226, 232, 240, 0.84);">
+            Chaque mois, le club remercie ses supporters les plus fidèles et reverse les recettes des tombolas à notre restaurant solidaire au cœur du stade.
+          </p>
+        </div>
+
+        <div class="promo-cards-grid">
+          <article class="promo-card-dark" data-reveal>
+            <div class="icon-tile icon-tile-red"><i class="fa-solid fa-ticket-simple"></i></div>
+            <h3>Concours Fidélité Mensuels</h3>
+            <p>
+              Chaque mois, le club récompense les supporters les plus actifs de l'app mobile avec <strong>des dizaines de places offertes</strong>, des surclassements VIP et des visites du vestiaire avant le coup d'envoi.
+            </p>
+          </article>
+
+          <article class="promo-card-dark" data-reveal>
+            <div class="icon-tile icon-tile-gold"><i class="fa-solid fa-pen-nib"></i></div>
+            <h3>Giveaways Pièces Signées</h3>
+            <p>
+              Maillots portés en match, gants, crampons et ballons officiels <strong>signés par les joueurs de l'équipe première</strong> sont offerts chaque mois par tirage au sort aux détenteurs d'Atlético Pass.
+            </p>
+          </article>
+
+          <article class="promo-card-dark" data-reveal>
+            <div class="icon-tile" style="background: rgba(16, 185, 129, 0.16); color: #6ee7b7;"><i class="fa-solid fa-bowl-food"></i></div>
+            <h3>Tombola Réinsertion SDF</h3>
+            <p>
+              Des tombolas régulières à petit prix permettent à tous les supporters de gagner des lots exclusifs tout en finançant la formation de personnes sans-abri aux métiers de la restauration.
+            </p>
+          </article>
+        </div>
+
+        <!-- Focus La Table Atlético + Photo réelle -->
+        <div class="restaurant-spotlight" data-reveal>
+          <div class="restaurant-photo-wrap">
+            <img src="assets/img/restaurant-solidaire.png" alt="Apprentis cuisiniers en formation au restaurant officiel La Table Atlético">
+          </div>
+          <div>
+            <span class="eyebrow eyebrow-dark" style="margin-bottom: 0.75rem;"><span class="eyebrow-dot"></span> Le Restaurant Officiel du Club</span>
+            <h3 style="font-size: clamp(1.35rem, 2.3vw, 1.85rem); margin-bottom: 0.75rem;">
+              La Table Atlético : se former en cuisine pour retrouver un emploi durable
+            </h3>
+            <p style="color: rgba(226, 232, 240, 0.88); margin-bottom: 1rem;">
+              Installé dans l'enceinte même du stade, notre restaurant officiel accueille des personnes en situation de précarité ou sans-abri. Encadrés par des chefs professionnels, nos apprentis y préparent les menus des jours de match et les repas de la semaine tout en décrochant une qualification reconnue (cuisine, pâtisserie, service en salle).
+            </p>
+            <ul class="check-list" style="margin: 0; color: rgba(248, 250, 252, 0.94);">
+              <li><i class="fa-solid fa-check"></i><span>Transparence totale : chaque billet de tombola affiche le nombre de repas et d'heures de formation financés.</span></li>
+              <li><i class="fa-solid fa-check"></i><span>Les supporters donateurs sont invités à venir déjeuner à <em>La Table Atlético</em> les jours de match.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Impact concret (compteurs animés) -->
+        <div class="evidence-strip" data-reveal>
+          <div class="evidence-box">
+            <div class="evidence-num" data-counter="1840" data-suffix="+">1 840+</div>
+            <div class="evidence-label">Places offertes aux fans fidèles cette saison</div>
+          </div>
+          <div class="evidence-box">
+            <div class="evidence-num" data-counter="144">144</div>
+            <div class="evidence-label">Maillots &amp; pièces signées distribués</div>
+          </div>
+          <div class="evidence-box">
+            <div class="evidence-num" data-counter="42">42</div>
+            <div class="evidence-label">Personnes SDF formées &amp; réinsérées</div>
+          </div>
+          <div class="evidence-box">
+            <div class="evidence-num" data-counter="12400" data-suffix="+">12 400+</div>
+            <div class="evidence-label">Repas formateurs servis au club</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- SECTION 7 : PUBLICITÉ CRÉÉE INTÉGRANT LES VALEURS DU CLUB            -->
+    <!-- ==================================================================== -->
+    <section id="publicite" class="section section-white">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Saison 2026 · Ensemble</span>
+          <h2 class="section-title">Au stade comme en cuisine, la même passion</h2>
+        </div>
+
+        <!-- Visuel Saison 2026 -->
+        <div class="ad-poster" id="officialAdPoster" role="button" tabindex="0" aria-label="Agrandir le visuel" data-reveal>
+          <img src="assets/img/pub-atletico.png"
+               alt="Supporters d'Atlético en tribune rouge et blanc et apprentis cuisiniers au restaurant du club"
+               class="ad-poster-bg">
+          <div class="ad-poster-scrim"></div>
+
+          <div class="ad-poster-content">
+            <div>
+              <div class="ad-poster-brand">
+                <img src="assets/img/logo-atletico.svg" alt="Écusson Atlético" width="44" height="44">
+                <div>
+                  <div class="ad-poster-kicker">Atlético Pass · Saison 2026</div>
+                  <div style="font-size: 0.85rem; color: rgba(255, 255, 255, 0.85); font-weight: 600;">Billetterie officielle · Concours &amp; Tombola Solidaire</div>
+                </div>
+              </div>
+
+              <h3 class="ad-poster-headline">
+                Un billet pour vibrer.<br>Une chance pour reconstruire.
+              </h3>
+
+              <p class="ad-poster-copy">
+                Sur l'app Atlético Pass, votre fidélité vous fait gagner des places et des maillots signés par les joueurs — et finance la formation en cuisine de personnes sans-abri dans le restaurant officiel du club.
+              </p>
+
+              <div class="ad-values-pills">
+                <span class="ad-value-pill"><i class="fa-solid fa-fire text-warning me-1"></i> Passion</span>
+                <span class="ad-value-pill"><i class="fa-solid fa-award text-warning me-1"></i> Fidélité</span>
+                <span class="ad-value-pill"><i class="fa-solid fa-hands-holding-heart text-warning me-1"></i> Réinsertion</span>
+              </div>
+            </div>
+
+            <div class="ad-poster-cta-card">
+              <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); font-weight: 800; margin-bottom: 0.35rem;">
+                Ce mois-ci dans l'app
+              </div>
+              <div style="font-weight: 800; font-size: 1.05rem; margin-bottom: 0.5rem;">
+                50 places offertes · 12 maillots dédicacés · 1 tombola solidaire
+              </div>
+              <div style="font-size: 0.82rem; color: rgba(226, 232, 240, 0.86); margin-bottom: 0.9rem;">
+                Billets dès 19 € en direct du club sur iOS, Android &amp; web.
+              </div>
+              <span class="btn btn-sm btn-gold" style="width: 100%; pointer-events: none;">
+                Télécharger Atlético Pass
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- SECTION 8 : FAQ & CALL TO ACTION FINAL                               -->
+    <!-- ==================================================================== -->
+    <section id="faq" class="section section-surface">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Besoin d'aide ?</span>
+          <h2 class="section-title">Tout savoir sur Atlético Pass &amp; nos tombolas</h2>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Comment gagner des places offertes et participer aux giveaways mensuels ?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Chaque billet acheté depuis l'application mobile <strong>Atlético Pass</strong> vous rapporte automatiquement des points fidélité (+150 pts/match) et des entrées aux tirages mensuels. Plus vous venez au stade sur la saison, plus vos chances de remporter des maillots dédicacés, pièces signées et places VIP augmentent.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Comment l'argent des tombolas solidaires aide-t-il les personnes sans-abri ?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              100 % des fonds issus des tickets de tombola solidaire financent les équipements, le salaire d'apprentissage et l'encadrement pédagogique de personnes sans-abri formées aux métiers de cuisinier, commis et serveur dans le restaurant officiel du club, <strong>La Table Atlético</strong>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Pourquoi Atlético Pass ne vend-il pas sur des sites revendeurs tiers ?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              En vendant directement nos billets sur l'application et le site officiel du club, nous garantissons un prix juste (zéro frais cachés), bloquons la contrefaçon grâce au QR code sécurisé et restons proches de nos supporters.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Puis-je revendre ou prêter ma place si j'ai un empêchement ?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Oui ! En 2 clics depuis votre téléphone, vous pouvez transférer votre billet à un ami ou le remettre en vente sur la bourse officielle Atlético Pass au prix facial d'achat.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-banner">
+      <div class="container" data-reveal>
+        <img src="assets/img/logo-atletico.svg" alt="Écusson Atlético" width="56" height="56" style="margin: 0 auto 1rem;">
+        <h2 class="section-title" style="color: var(--white);">Prêt à vivre le prochain match autrement ?</h2>
+        <p style="color: rgba(226, 232, 240, 0.86); max-width: 560px; margin: 0 auto 1.6rem;">
+          Rejoignez la communauté Atlético Pass, cumulez vos premiers points fidélité et soutenez les apprentis de La Table Atlético.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem;">
+          <a href="#top" class="btn btn-primary">
+            <i class="fa-brands fa-apple"></i> Télécharger sur iOS &amp; Android
+          </a>
+          <a href="#promotion" class="btn btn-ghost-light">
+            Voir les concours du mois
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div style="display: flex; align-items: center; gap: 0.65rem;">
+        <img src="assets/img/logo-atletico.svg" alt="Logo Atlético" width="28" height="28" style="object-fit: contain;">
+        <span><strong style="color: var(--white);">Atlético Pass</strong> · Billetterie officielle &amp; programme solidaire La Table Atlético</span>
+      </div>
+      <div>
+        © 2026 Atlético Pass · Tous droits réservés
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="adLightbox" aria-hidden="true" role="dialog" aria-label="Aperçu plein écran Atlético Pass Saison 2026">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="closeAdLightbox" aria-label="Fermer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="adLightboxContent"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
